@@ -1,4 +1,23 @@
-# Base layout template with Gulp, SCSS and Stylelint
-1. Create a repo using this template
-1. Replace `<your_account>` and `<repo_name>` with your Github username and the new repo name
-    - [DEMO LINK](https://<your_account>.github.io/<repo_name>/)
+# Bang & Olufsen Landing Page
+
+This project is a responsive landing page built with semantic HTML and SCSS.
+It follows a clean structure and modern frontend best practices.
+
+---
+
+## 🔗 Demo
+
+[DEMO LINK](https://OleksandrY0.github.io/Landing-page/)
+
+---
+
+## 🛠 Technologies Used
+
+- HTML5
+- SCSS (Sass)
+- Google Fonts
+- Responsive layout (Flexbox)
+
+
+
+
