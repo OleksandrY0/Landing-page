@@ -5,19 +5,53 @@ It follows a clean structure and modern frontend best practices.
 
 ---
 
-## 🔗 Demo
+## 🛠️ Technologies Used
 
-[DEMO LINK](https://OleksandrY0.github.io/Landing-page/)
+- **HTML5**
+- **CSS3** (Flexbox, Grid)
+- **Parcel**
 
 ---
 
-## 🛠 Technologies Used
+## 🌐 Preview
 
-- HTML5
-- SCSS (Sass)
-- Google Fonts
-- Responsive layout (Flexbox)
+- [Live Demo](https://OleksandrY0.github.io/Landing-page/)
+- [Figma Design](https://www.figma.com/design/DtkQmQ797hk0nI4KfMi2Uq/BOSE-New-Version?node-id=6817-212)
 
+---
 
+## 🚀 Getting Started
+
+### 1. Clone the repository:
+
+```bash
+git clone https://github.com/yourusername/Landing-page.git
+```
+
+### 2. Install dependencies:
+
+```bash
+npm install
+```
+
+### 3. Start the development server:
+
+```bash
+npm run start
+```
+
+### 4. Open the project in your browser:
+
+http://localhost:1234
+
+📌 Features
+
+✅ Fully responsive layout
+
+🎨 Modern design
+
+⚡ Built with Parcel bundler
+
+🖱️ Interactive elements
 
 
